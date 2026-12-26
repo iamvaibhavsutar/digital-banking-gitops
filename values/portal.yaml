@@ -3,7 +3,7 @@ tier: frontend
 runAsUser: 101
 image:
   repository: 697169065791.dkr.ecr.ap-south-1.amazonaws.com/portal
-  tag: 1.0.0
+  tag: b5-4051e06
 ingress:
   paths: ["/"]
 probes:
