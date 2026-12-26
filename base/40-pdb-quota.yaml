@@ -4,6 +4,6 @@ metadata: { name: banking-quota, namespace: banking }
 spec:
   hard:
     requests.cpu: "3"
-    requests.memory: 5Gi
-    limits.memory: 8Gi
+    requests.memory: 7Gi
+    limits.memory: 12Gi
     pods: "40"
