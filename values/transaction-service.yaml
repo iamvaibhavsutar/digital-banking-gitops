@@ -2,7 +2,7 @@ name: transaction-service
 tier: backend
 image:
   repository: 697169065791.dkr.ecr.ap-south-1.amazonaws.com/transaction-service
-  tag: b5-4051e06
+  tag: 1.0.0
 ingress:
   paths: ["/api/transactions"]
 envFromConfigMap: [bank-config]
